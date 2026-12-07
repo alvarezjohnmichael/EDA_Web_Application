@@ -1,0 +1,27 @@
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Large datasets
+data/raw/
+data/processed/*.csv
+*.parquet
+
+# Model files
+*.pkl
+*.joblib
+*.h5
+*.keras
+
+# Environment variables
+.env
+
+# System files
+.DS_Store
+Thumbs.dbgit status
