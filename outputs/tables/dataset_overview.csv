@@ -1,0 +1,4 @@
+dataset,rows,columns,unique_buildings
+train_sample,200000,4,1426.0
+building_metadata,1449,6,1449.0
+weather_train,139773,9,
